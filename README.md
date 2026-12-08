@@ -60,12 +60,12 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 <img src="assets/lbl-act.svg" width="100%" alt="LATEST ACTIVITY: last 6 repositories pushed">
 
 <p align="center">
-  <a href="https://github.com/rmayormartins/ai-news-radar"><img src="assets/act-1.svg" width="49%" alt="ai-news-radar: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/ai-news-radar"></a>
-  <a href="https://github.com/rmayormartins/telecom-news-radar"><img src="assets/act-2.svg" width="49%" alt="telecom-news-radar: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/telecom-news-radar"></a>
-  <a href="https://github.com/rmayormartins/math-cheatsheet"><img src="assets/act-3.svg" width="49%" alt="math-cheatsheet: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/math-cheatsheet"></a>
-  <a href="https://github.com/rmayormartins/spacelab-dashboard"><img src="assets/act-4.svg" width="49%" alt="spacelab-dashboard: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/spacelab-dashboard"></a>
-  <a href="https://github.com/rmayormartins/ifsc-riscosj"><img src="assets/act-5.svg" width="49%" alt="ifsc-riscosj: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/ifsc-riscosj"></a>
-  <a href="https://github.com/rmayormartins/starlink-commander"><img src="assets/act-6.svg" width="49%" alt="starlink-commander: JavaScript · pushed today. Last push today. Link: https://github.com/rmayormartins/starlink-commander"></a>
+  <a href="https://github.com/rmayormartins/telecom-news-radar"><img src="assets/act-1.svg" width="49%" alt="telecom-news-radar: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/telecom-news-radar"></a>
+  <a href="https://github.com/rmayormartins/starlink-commander"><img src="assets/act-2.svg" width="49%" alt="starlink-commander: JavaScript · pushed today. Last push today. Link: https://github.com/rmayormartins/starlink-commander"></a>
+  <a href="https://github.com/rmayormartins/spacelab-dashboard"><img src="assets/act-3.svg" width="49%" alt="spacelab-dashboard: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/spacelab-dashboard"></a>
+  <a href="https://github.com/rmayormartins/ifsc-riscosj"><img src="assets/act-4.svg" width="49%" alt="ifsc-riscosj: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/ifsc-riscosj"></a>
+  <a href="https://github.com/rmayormartins/ai-news-radar"><img src="assets/act-5.svg" width="49%" alt="ai-news-radar: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/ai-news-radar"></a>
+  <a href="https://github.com/rmayormartins/math-cheatsheet"><img src="assets/act-6.svg" width="49%" alt="math-cheatsheet: HTML · pushed 1 d ago. Last push 1 d ago. Link: https://github.com/rmayormartins/math-cheatsheet"></a>
 </p>
 
 <img src="assets/lbl-top.svg" width="100%" alt="MOST STARRED &amp; FORKED: all time">
@@ -73,7 +73,7 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 <p align="center">
   <a href="https://github.com/rmayormartins/IFSC-Codespace-ENG-ADS-JAVA-POO"><img src="assets/top-1.svg" width="49%" alt="IFSC-Codespace-ENG-ADS-JAVA-POO: no language · 18 stars · 66 forks. Last push 1.5 y ago. Link: https://github.com/rmayormartins/IFSC-Codespace-ENG-ADS-JAVA-POO"></a>
   <a href="https://github.com/rmayormartins/IFSC-Codespace-ENG-C-PRG1"><img src="assets/top-2.svg" width="49%" alt="IFSC-Codespace-ENG-C-PRG1: C · 0 stars · 9 forks. Last push 1.8 y ago. Link: https://github.com/rmayormartins/IFSC-Codespace-ENG-C-PRG1"></a>
-  <a href="https://github.com/rmayormartins/SPACE-AI-PY-yolov5-farm-cattle"><img src="assets/top-3.svg" width="49%" alt="SPACE-AI-PY-yolov5-farm-cattle: Python · 1 star · 1 fork. Last push 1.9 y ago. Link: https://github.com/rmayormartins/SPACE-AI-PY-yolov5-farm-cattle"></a>
+  <a href="https://github.com/rmayormartins/SPACE-AI-PY-yolov5-farm-cattle"><img src="assets/top-3.svg" width="49%" alt="SPACE-AI-PY-yolov5-farm-cattle: Python · 1 star · 1 fork. Last push 2.0 y ago. Link: https://github.com/rmayormartins/SPACE-AI-PY-yolov5-farm-cattle"></a>
   <a href="https://github.com/rmayormartins/iss-commander"><img src="assets/top-4.svg" width="49%" alt="iss-commander: HTML · 1 star · 0 forks. Last push 5 mo ago. Link: https://github.com/rmayormartins/iss-commander"></a>
 </p>
 
@@ -82,17 +82,17 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 
 | Metric | Value | Metric | Value |
 |:--|:--|:--|:--|
-| Public repositories | **90 (91 incl. forks)** | Days on GitHub | **4,123 (since 2015-08-23)** |
+| Public repositories | **90 (91 incl. forks)** | Days on GitHub | **4,124 (since 2015-08-23)** |
 | Total stars | **25 (avg 0.28)** | Total forks | **77 (avg 0.86)** |
 | Star std deviation | **1.91** | Fork std deviation | **7.01** |
 | Repos with 5+ stars | **1** | Repos with 0 stars | **82** |
 | Forks > stars | **3 repos** | Avg repo size | **5.8 MB** |
-| Largest repo | **starlink-commander (391.3 MB)** | Total size | **518.7 MB** |
+| Largest repo | **starlink-commander (392.2 MB)** | Total size | **519.9 MB** |
 | Most common language | **HTML** | Unique languages | **10** |
 | Top languages | **HTML (33), Python (27), Jupyter Notebook (9)** | GitHub Pages sites | **36** |
 | Pushed in last 90 days | **21 (23.3%)** | Avg open issues per repo | **0.03** |
 | Most starred | **IFSC-Codespace-ENG-ADS-JAVA-POO (18)** | Most forked | **IFSC-Codespace-ENG-ADS-JAVA-POO (66)** |
-| Latest push | **ai-news-radar (today)** | Longest dormant | **TELE-RF-Arduino-nRF24L01 (2,038 d)** |
+| Latest push | **telecom-news-radar (today)** | Longest dormant | **TELE-RF-Arduino-nRF24L01 (2,039 d)** |
 | First repository | **rmayormartins.github.io (2021-05-07)** | Newest repository | **math-cheatsheet (2026-12-07)** |
 | Repos with open issues | **3 (IFSC-TCC-TYPST, REPL-PY-pygames-dragster, sat-commander)** | Followers | **56** |
 | Contributions (12 mo) | **631** | Commits (12 mo) | **568** |
@@ -108,21 +108,21 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 
 | | Live site | Source | Language | Last deploy |
 |:-:|:--|:--|:--|--:|
-| 📡 | [ai-news-radar](https://rmayormartins.github.io/ai-news-radar/) | [code](https://github.com/rmayormartins/ai-news-radar) | HTML | today |
 | 📡 | [telecom-news-radar](https://rmayormartins.github.io/telecom-news-radar/) | [code](https://github.com/rmayormartins/telecom-news-radar) | HTML | today |
-| 🌐 | [math-cheatsheet](https://rmayormartins.github.io/math-cheatsheet/) | [code](https://github.com/rmayormartins/math-cheatsheet) | HTML | today |
+| 🛰️ | [starlink-commander](https://rmayormartins.github.io/starlink-commander/) | [code](https://github.com/rmayormartins/starlink-commander) | JavaScript | today |
 | 🌐 | [spacelab-dashboard](https://rmayormartins.github.io/spacelab-dashboard/) | [code](https://github.com/rmayormartins/spacelab-dashboard) | HTML | today |
 | 🎓 | [ifsc-riscosj](https://rmayormartins.github.io/ifsc-riscosj/) | [code](https://github.com/rmayormartins/ifsc-riscosj) | HTML | today |
-| 🛰️ | [starlink-commander](https://rmayormartins.github.io/starlink-commander/) | [code](https://github.com/rmayormartins/starlink-commander) | JavaScript | today |
-| 🌐 | [bairro-bigode](https://rmayormartins.github.io/bairro-bigode/) | [code](https://github.com/rmayormartins/bairro-bigode) | HTML | 5 d ago |
-| 🎓 | [ifsc-sdr](https://rmayormartins.github.io/ifsc-sdr/) | [code](https://github.com/rmayormartins/ifsc-sdr) | HTML | 6 d ago |
-| 🌐 | [reels.studio](https://rmayormartins.github.io/reels.studio/) | [code](https://github.com/rmayormartins/reels.studio) | HTML | 13 d ago |
-| 🌐 | [spacelab-golds](https://rmayormartins.github.io/spacelab-golds/) | [code](https://github.com/rmayormartins/spacelab-golds) | HTML | 19 d ago |
-| 🤖 | [ia-tools](https://rmayormartins.github.io/ia-tools/) | [code](https://github.com/rmayormartins/ia-tools) | HTML | 25 d ago |
+| 📡 | [ai-news-radar](https://rmayormartins.github.io/ai-news-radar/) | [code](https://github.com/rmayormartins/ai-news-radar) | HTML | today |
+| 🌐 | [math-cheatsheet](https://rmayormartins.github.io/math-cheatsheet/) | [code](https://github.com/rmayormartins/math-cheatsheet) | HTML | 1 d ago |
+| 🌐 | [bairro-bigode](https://rmayormartins.github.io/bairro-bigode/) | [code](https://github.com/rmayormartins/bairro-bigode) | HTML | 6 d ago |
+| 🎓 | [ifsc-sdr](https://rmayormartins.github.io/ifsc-sdr/) | [code](https://github.com/rmayormartins/ifsc-sdr) | HTML | 7 d ago |
+| 🌐 | [reels.studio](https://rmayormartins.github.io/reels.studio/) | [code](https://github.com/rmayormartins/reels.studio) | HTML | 14 d ago |
+| 🌐 | [spacelab-golds](https://rmayormartins.github.io/spacelab-golds/) | [code](https://github.com/rmayormartins/spacelab-golds) | HTML | 20 d ago |
+| 🤖 | [ia-tools](https://rmayormartins.github.io/ia-tools/) | [code](https://github.com/rmayormartins/ia-tools) | HTML | 26 d ago |
 | 📶 | [telecom-tools](https://rmayormartins.github.io/telecom-tools/) | [code](https://github.com/rmayormartins/telecom-tools) | HTML | 1 mo ago |
 | 🛰️ | [sat-commander](https://rmayormartins.github.io/sat-commander/) | [code](https://github.com/rmayormartins/sat-commander) | HTML | 1 mo ago |
-| 🎓 | [IFSC-corretor-enem](https://rmayormartins.github.io/IFSC-corretor-enem/) | [code](https://github.com/rmayormartins/IFSC-corretor-enem) | JavaScript | 1 mo ago |
-| 🌐 | [sistema-pei](https://rmayormartins.github.io/sistema-pei/) | [code](https://github.com/rmayormartins/sistema-pei) | JavaScript | 1 mo ago |
+| 🎓 | [IFSC-corretor-enem](https://rmayormartins.github.io/IFSC-corretor-enem/) | [code](https://github.com/rmayormartins/IFSC-corretor-enem) | JavaScript | 2 mo ago |
+| 🌐 | [sistema-pei](https://rmayormartins.github.io/sistema-pei/) | [code](https://github.com/rmayormartins/sistema-pei) | JavaScript | 2 mo ago |
 | 🌐 | [bot-tools](https://rmayormartins.github.io/bot-tools/) | [code](https://github.com/rmayormartins/bot-tools) | HTML | 2 mo ago |
 | 🌐 | [arducar-lab](https://rmayormartins.github.io/arducar-lab/) | [code](https://github.com/rmayormartins/arducar-lab) | HTML | 2 mo ago |
 | 🌐 | [myfll-lab](https://rmayormartins.github.io/myfll-lab/) | [code](https://github.com/rmayormartins/myfll-lab) | HTML | 2 mo ago |
@@ -152,23 +152,23 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 
 | Repository | Language | ⭐ | 🍴 | Created | Last push | Signal |
 |:--|:--|--:|--:|:--|--:|:-:|
-| [ai-news-radar](https://github.com/rmayormartins/ai-news-radar) [🌐](https://rmayormartins.github.io/ai-news-radar/) | HTML | 0 | 0 | Jun 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
-| [rmayormartins](https://github.com/rmayormartins/rmayormartins) | Python | 0 | 0 | May 2021 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
 | [telecom-news-radar](https://github.com/rmayormartins/telecom-news-radar) [🌐](https://rmayormartins.github.io/telecom-news-radar/) | HTML | 0 | 0 | Jun 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
-| [math-cheatsheet](https://github.com/rmayormartins/math-cheatsheet) [🌐](https://rmayormartins.github.io/math-cheatsheet/) | HTML | 0 | 0 | Dec 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
+| [starlink-commander](https://github.com/rmayormartins/starlink-commander) [🌐](https://rmayormartins.github.io/starlink-commander/) | JavaScript | 0 | 0 | Aug 2025 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
 | [spacelab-dashboard](https://github.com/rmayormartins/spacelab-dashboard) [🌐](https://rmayormartins.github.io/spacelab-dashboard/) | HTML | 0 | 0 | Nov 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
 | [ifsc-riscosj](https://github.com/rmayormartins/ifsc-riscosj) [🌐](https://rmayormartins.github.io/ifsc-riscosj/) | HTML | 0 | 0 | Nov 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
-| [starlink-commander](https://github.com/rmayormartins/starlink-commander) [🌐](https://rmayormartins.github.io/starlink-commander/) | JavaScript | 0 | 0 | Aug 2025 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
-| [bairro-bigode](https://github.com/rmayormartins/bairro-bigode) [🌐](https://rmayormartins.github.io/bairro-bigode/) | HTML | 0 | 0 | Nov 2026 | 5 d ago | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
-| [ifsc-sdr](https://github.com/rmayormartins/ifsc-sdr) [🌐](https://rmayormartins.github.io/ifsc-sdr/) | HTML | 0 | 0 | Dec 2026 | 6 d ago | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
-| [reels.studio](https://github.com/rmayormartins/reels.studio) [🌐](https://rmayormartins.github.io/reels.studio/) | HTML | 0 | 0 | Nov 2026 | 13 d ago | <img src="assets/signal-4.svg" height="14" alt="signal 4/5"> |
-| [spacelab-golds](https://github.com/rmayormartins/spacelab-golds) [🌐](https://rmayormartins.github.io/spacelab-golds/) | HTML | 0 | 0 | Nov 2026 | 19 d ago | <img src="assets/signal-4.svg" height="14" alt="signal 4/5"> |
-| [ia-tools](https://github.com/rmayormartins/ia-tools) [🌐](https://rmayormartins.github.io/ia-tools/) | HTML | 0 | 0 | May 2025 | 25 d ago | <img src="assets/signal-4.svg" height="14" alt="signal 4/5"> |
+| [ai-news-radar](https://github.com/rmayormartins/ai-news-radar) [🌐](https://rmayormartins.github.io/ai-news-radar/) | HTML | 0 | 0 | Jun 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
+| [rmayormartins](https://github.com/rmayormartins/rmayormartins) | Python | 0 | 0 | May 2021 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
+| [math-cheatsheet](https://github.com/rmayormartins/math-cheatsheet) [🌐](https://rmayormartins.github.io/math-cheatsheet/) | HTML | 0 | 0 | Dec 2026 | 1 d ago | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
+| [bairro-bigode](https://github.com/rmayormartins/bairro-bigode) [🌐](https://rmayormartins.github.io/bairro-bigode/) | HTML | 0 | 0 | Nov 2026 | 6 d ago | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
+| [ifsc-sdr](https://github.com/rmayormartins/ifsc-sdr) [🌐](https://rmayormartins.github.io/ifsc-sdr/) | HTML | 0 | 0 | Dec 2026 | 7 d ago | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
+| [reels.studio](https://github.com/rmayormartins/reels.studio) [🌐](https://rmayormartins.github.io/reels.studio/) | HTML | 0 | 0 | Nov 2026 | 14 d ago | <img src="assets/signal-4.svg" height="14" alt="signal 4/5"> |
+| [spacelab-golds](https://github.com/rmayormartins/spacelab-golds) [🌐](https://rmayormartins.github.io/spacelab-golds/) | HTML | 0 | 0 | Nov 2026 | 20 d ago | <img src="assets/signal-4.svg" height="14" alt="signal 4/5"> |
+| [ia-tools](https://github.com/rmayormartins/ia-tools) [🌐](https://rmayormartins.github.io/ia-tools/) | HTML | 0 | 0 | May 2025 | 26 d ago | <img src="assets/signal-4.svg" height="14" alt="signal 4/5"> |
 | [IFSC-cooperamais](https://github.com/rmayormartins/IFSC-cooperamais) | C++ | 0 | 0 | Oct 2026 | 1 mo ago | <img src="assets/signal-3.svg" height="14" alt="signal 3/5"> |
 | [telecom-tools](https://github.com/rmayormartins/telecom-tools) [🌐](https://rmayormartins.github.io/telecom-tools/) | HTML | 0 | 0 | Apr 2026 | 1 mo ago | <img src="assets/signal-3.svg" height="14" alt="signal 3/5"> |
 | [sat-commander](https://github.com/rmayormartins/sat-commander) [🌐](https://rmayormartins.github.io/sat-commander/) | HTML | 0 | 0 | Jun 2026 | 1 mo ago | <img src="assets/signal-3.svg" height="14" alt="signal 3/5"> |
-| [IFSC-corretor-enem](https://github.com/rmayormartins/IFSC-corretor-enem) [🌐](https://rmayormartins.github.io/IFSC-corretor-enem/) | JavaScript | 0 | 0 | Apr 2026 | 1 mo ago | <img src="assets/signal-3.svg" height="14" alt="signal 3/5"> |
-| [sistema-pei](https://github.com/rmayormartins/sistema-pei) [🌐](https://rmayormartins.github.io/sistema-pei/) | JavaScript | 0 | 0 | May 2026 | 1 mo ago | <img src="assets/signal-3.svg" height="14" alt="signal 3/5"> |
+| [IFSC-corretor-enem](https://github.com/rmayormartins/IFSC-corretor-enem) [🌐](https://rmayormartins.github.io/IFSC-corretor-enem/) | JavaScript | 0 | 0 | Apr 2026 | 2 mo ago | <img src="assets/signal-3.svg" height="14" alt="signal 3/5"> |
+| [sistema-pei](https://github.com/rmayormartins/sistema-pei) [🌐](https://rmayormartins.github.io/sistema-pei/) | JavaScript | 0 | 0 | May 2026 | 2 mo ago | <img src="assets/signal-3.svg" height="14" alt="signal 3/5"> |
 | [bot-tools](https://github.com/rmayormartins/bot-tools) [🌐](https://rmayormartins.github.io/bot-tools/) | HTML | 0 | 0 | Oct 2026 | 2 mo ago | <img src="assets/signal-3.svg" height="14" alt="signal 3/5"> |
 | [arducar-lab](https://github.com/rmayormartins/arducar-lab) [🌐](https://rmayormartins.github.io/arducar-lab/) | HTML | 0 | 0 | Sep 2026 | 2 mo ago | <img src="assets/signal-3.svg" height="14" alt="signal 3/5"> |
 | [myfll-lab](https://github.com/rmayormartins/myfll-lab) [🌐](https://rmayormartins.github.io/myfll-lab/) | HTML | 0 | 0 | Sep 2026 | 2 mo ago | <img src="assets/signal-3.svg" height="14" alt="signal 3/5"> |
@@ -199,29 +199,29 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 | [IFSC-Codespace-ENG-C-PRG1](https://github.com/rmayormartins/IFSC-Codespace-ENG-C-PRG1) | C | 0 | 9 | Aug 2024 | 1.8 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
 | [SPACE-PY-c-cpp-inspector](https://github.com/rmayormartins/SPACE-PY-c-cpp-inspector) | Python | 0 | 0 | Jan 2025 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
 | [SPACE-AI-PY-ai-multiagents-committee](https://github.com/rmayormartins/SPACE-AI-PY-ai-multiagents-committee) | Python | 0 | 0 | Jan 2025 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-gtm-keras-h5-predictor](https://github.com/rmayormartins/SPACE-AI-PY-gtm-keras-h5-predictor) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-PY-gtm-scope](https://github.com/rmayormartins/SPACE-PY-gtm-scope) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-image-classifier-interactive](https://github.com/rmayormartins/SPACE-AI-PY-image-classifier-interactive) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-image-classifier](https://github.com/rmayormartins/SPACE-AI-PY-image-classifier) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-PY-image-conversor-dpi](https://github.com/rmayormartins/SPACE-PY-image-conversor-dpi) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-image-enhancer](https://github.com/rmayormartins/SPACE-AI-PY-image-enhancer) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-PY-image-inspector](https://github.com/rmayormartins/SPACE-PY-image-inspector) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-PY-image-license-inspector](https://github.com/rmayormartins/SPACE-PY-image-license-inspector) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-ai-q-learning-vacuum-robot](https://github.com/rmayormartins/SPACE-AI-PY-ai-q-learning-vacuum-robot) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-PY-java-inspector-judge](https://github.com/rmayormartins/SPACE-PY-java-inspector-judge) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-PY-aia-scope](https://github.com/rmayormartins/SPACE-PY-aia-scope) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-neural-style-transfer-deepdreaming](https://github.com/rmayormartins/SPACE-AI-PY-neural-style-transfer-deepdreaming) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-neural-style-transfer](https://github.com/rmayormartins/SPACE-AI-PY-neural-style-transfer) | Jupyter Notebook | 0 | 0 | Nov 2023 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-nlp-rag-langchain](https://github.com/rmayormartins/SPACE-AI-PY-nlp-rag-langchain) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-ocr-img2txt](https://github.com/rmayormartins/SPACE-AI-PY-ocr-img2txt) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-PY-onnx-scope](https://github.com/rmayormartins/SPACE-PY-onnx-scope) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-PY-pth-scope](https://github.com/rmayormartins/SPACE-PY-pth-scope) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-sentiment-analysis-committee](https://github.com/rmayormartins/SPACE-AI-PY-sentiment-analysis-committee) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-speech-accent-ES-PT-classifier](https://github.com/rmayormartins/SPACE-AI-PY-speech-accent-ES-PT-classifier) | Python | 1 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-PY-speech-scope](https://github.com/rmayormartins/SPACE-PY-speech-scope) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-svgbuilder-llama3](https://github.com/rmayormartins/SPACE-AI-PY-svgbuilder-llama3) | Python | 0 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-yolov5-farm-cattle](https://github.com/rmayormartins/SPACE-AI-PY-yolov5-farm-cattle) | Python | 1 | 1 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [SPACE-AI-PY-yolov5-sunspot-hunter](https://github.com/rmayormartins/SPACE-AI-PY-yolov5-sunspot-hunter) | Python | 1 | 0 | Dec 2024 | 1.9 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-gtm-keras-h5-predictor](https://github.com/rmayormartins/SPACE-AI-PY-gtm-keras-h5-predictor) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-PY-gtm-scope](https://github.com/rmayormartins/SPACE-PY-gtm-scope) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-image-classifier-interactive](https://github.com/rmayormartins/SPACE-AI-PY-image-classifier-interactive) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-image-classifier](https://github.com/rmayormartins/SPACE-AI-PY-image-classifier) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-PY-image-conversor-dpi](https://github.com/rmayormartins/SPACE-PY-image-conversor-dpi) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-image-enhancer](https://github.com/rmayormartins/SPACE-AI-PY-image-enhancer) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-PY-image-inspector](https://github.com/rmayormartins/SPACE-PY-image-inspector) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-PY-image-license-inspector](https://github.com/rmayormartins/SPACE-PY-image-license-inspector) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-ai-q-learning-vacuum-robot](https://github.com/rmayormartins/SPACE-AI-PY-ai-q-learning-vacuum-robot) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-PY-java-inspector-judge](https://github.com/rmayormartins/SPACE-PY-java-inspector-judge) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-PY-aia-scope](https://github.com/rmayormartins/SPACE-PY-aia-scope) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-neural-style-transfer-deepdreaming](https://github.com/rmayormartins/SPACE-AI-PY-neural-style-transfer-deepdreaming) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-neural-style-transfer](https://github.com/rmayormartins/SPACE-AI-PY-neural-style-transfer) | Jupyter Notebook | 0 | 0 | Nov 2023 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-nlp-rag-langchain](https://github.com/rmayormartins/SPACE-AI-PY-nlp-rag-langchain) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-ocr-img2txt](https://github.com/rmayormartins/SPACE-AI-PY-ocr-img2txt) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-PY-onnx-scope](https://github.com/rmayormartins/SPACE-PY-onnx-scope) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-PY-pth-scope](https://github.com/rmayormartins/SPACE-PY-pth-scope) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-sentiment-analysis-committee](https://github.com/rmayormartins/SPACE-AI-PY-sentiment-analysis-committee) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-speech-accent-ES-PT-classifier](https://github.com/rmayormartins/SPACE-AI-PY-speech-accent-ES-PT-classifier) | Python | 1 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-PY-speech-scope](https://github.com/rmayormartins/SPACE-PY-speech-scope) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-svgbuilder-llama3](https://github.com/rmayormartins/SPACE-AI-PY-svgbuilder-llama3) | Python | 0 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-yolov5-farm-cattle](https://github.com/rmayormartins/SPACE-AI-PY-yolov5-farm-cattle) | Python | 1 | 1 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [SPACE-AI-PY-yolov5-sunspot-hunter](https://github.com/rmayormartins/SPACE-AI-PY-yolov5-sunspot-hunter) | Python | 1 | 0 | Dec 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
 | [SHINY-R-DiagnosticDataset](https://github.com/rmayormartins/SHINY-R-DiagnosticDataset) | R | 0 | 0 | Oct 2024 | 2.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
 | [TELE-RF-Antenna-NEC2C-Diagram-Imp](https://github.com/rmayormartins/TELE-RF-Antenna-NEC2C-Diagram-Imp) | Jupyter Notebook | 0 | 0 | Aug 2024 | 2.3 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
 | [REPL-PY-pygames-dragster](https://github.com/rmayormartins/REPL-PY-pygames-dragster) | Python | 0 | 0 | Jul 2024 | 2.4 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
@@ -245,7 +245,7 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 
 </details>
 
-<p align="right"><sub>🤖 Auto-updated daily by <a href="generate_stats.py">generate_stats.py</a> (GitHub Actions) · last sync 2026-12-07 18:08 UTC</sub></p>
+<p align="right"><sub>🤖 Auto-updated daily by <a href="generate_stats.py">generate_stats.py</a> (GitHub Actions) · last sync 2026-12-08 17:25 UTC</sub></p>
 <!--END_STATS-->
 
 #### <img src="assets/sec-stack.svg" width="100%" alt="Section 07: TECH STACK. languages, libraries and rigs.">
