@@ -33,7 +33,7 @@ ASSETS = "assets"
 # =============================================================================
 # CONTEÚDO (edite aqui)
 # =============================================================================
-NAME = "RAMON MAYOR MARTINS"
+NAME = "Ramon Mayor Martins"
 DEGREE = "Ph.D."
 ROLES = [
     "Associate Professor · Telecommunications Engineering · IFSC São José",
@@ -108,7 +108,7 @@ SPACES = [
 ]
 
 CONTACT = [("INSTITUTIONAL", "ramon.mayor at ifsc.edu.br"),
-           ("PERSONAL", "mayor at linuxmail.org"),
+           ("PERSONAL", "rmayormartins at gmail.com"),
            ("PROFILE", "rmayormartins.github.io")]
 FOOTER_NOTE = "73 de PU4MAY · built with Python + GitHub Actions"
 
