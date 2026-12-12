@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://rmayormartins.github.io/"><img src="assets/hero.svg" width="100%" alt="RAMON MAYOR MARTINS, Ph.D. Associate Professor · Telecommunications Engineering · IFSC São José. Research &amp; Innovation Coordinator · IFSC São José. Postdoctoral research in Educational Games · UFSC, 2025. Callsign PU4MAY."></a>
+  <a href="https://rmayormartins.github.io/"><img src="assets/hero.svg" width="100%" alt="Ramon Mayor Martins, Ph.D. Associate Professor · Telecommunications Engineering · IFSC São José. Research &amp; Innovation Coordinator · IFSC São José. Postdoctoral research in Educational Games · UFSC, 2025. Callsign PU4MAY."></a>
 </p>
 
 #### <img src="assets/sec-about.svg" width="100%" alt="Section 01: ABOUT. who is on the other side.">
@@ -383,7 +383,7 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 <sub>_...And eternal love with: Computer: XT, MSX; Processor: Zilog Z80; instructions: goto, gosub, gotoxy; libraries: graphics.h, conio.h, Allegro; IDEs: QBasic, Turbo C, devc++ and codeblock_</sub><br>
 
 <p align="center">
-  <img src="assets/panel-contact.svg" width="100%" alt="Contact: INSTITUTIONAL: ramon.mayor at ifsc.edu.br; PERSONAL: mayor at linuxmail.org; PROFILE: rmayormartins.github.io">
+  <img src="assets/panel-contact.svg" width="100%" alt="Contact: INSTITUTIONAL: ramon.mayor at ifsc.edu.br; PERSONAL: rmayormartins at gmail.com; PROFILE: rmayormartins.github.io">
 </p>
 
 <p align="center"><sub>ramon.mayor at ifsc.edu.br  ·  rmayormartins at gmail.com  ·  callsign PU4MAY</sub></p>
