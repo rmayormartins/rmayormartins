@@ -60,12 +60,12 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 <img src="assets/lbl-act.svg" width="100%" alt="LATEST ACTIVITY: last 6 repositories pushed">
 
 <p align="center">
-  <a href="https://github.com/rmayormartins/telecom-news-radar"><img src="assets/act-1.svg" width="49%" alt="telecom-news-radar: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/telecom-news-radar"></a>
-  <a href="https://github.com/rmayormartins/starlink-commander"><img src="assets/act-2.svg" width="49%" alt="starlink-commander: JavaScript · pushed today. Last push today. Link: https://github.com/rmayormartins/starlink-commander"></a>
-  <a href="https://github.com/rmayormartins/ifsc-sat"><img src="assets/act-3.svg" width="49%" alt="ifsc-sat: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/ifsc-sat"></a>
-  <a href="https://github.com/rmayormartins/spacelab-dashboard"><img src="assets/act-4.svg" width="49%" alt="spacelab-dashboard: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/spacelab-dashboard"></a>
-  <a href="https://github.com/rmayormartins/ifsc-riscosj"><img src="assets/act-5.svg" width="49%" alt="ifsc-riscosj: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/ifsc-riscosj"></a>
-  <a href="https://github.com/rmayormartins/ai-news-radar"><img src="assets/act-6.svg" width="49%" alt="ai-news-radar: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/ai-news-radar"></a>
+  <a href="https://github.com/rmayormartins/ai-news-radar"><img src="assets/act-1.svg" width="49%" alt="ai-news-radar: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/ai-news-radar"></a>
+  <a href="https://github.com/rmayormartins/telecom-news-radar"><img src="assets/act-2.svg" width="49%" alt="telecom-news-radar: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/telecom-news-radar"></a>
+  <a href="https://github.com/rmayormartins/starlink-commander"><img src="assets/act-3.svg" width="49%" alt="starlink-commander: JavaScript · pushed today. Last push today. Link: https://github.com/rmayormartins/starlink-commander"></a>
+  <a href="https://github.com/rmayormartins/ifsc-sat"><img src="assets/act-4.svg" width="49%" alt="ifsc-sat: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/ifsc-sat"></a>
+  <a href="https://github.com/rmayormartins/spacelab-dashboard"><img src="assets/act-5.svg" width="49%" alt="spacelab-dashboard: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/spacelab-dashboard"></a>
+  <a href="https://github.com/rmayormartins/ifsc-riscosj"><img src="assets/act-6.svg" width="49%" alt="ifsc-riscosj: HTML · pushed today. Last push today. Link: https://github.com/rmayormartins/ifsc-riscosj"></a>
 </p>
 
 <img src="assets/lbl-top.svg" width="100%" alt="MOST STARRED &amp; FORKED: all time">
@@ -92,7 +92,7 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 | Top languages | **HTML (34), Python (27), Jupyter Notebook (9)** | GitHub Pages sites | **37** |
 | Pushed in last 90 days | **20 (22.0%)** | Avg open issues per repo | **0.03** |
 | Most starred | **IFSC-Codespace-ENG-ADS-JAVA-POO (18)** | Most forked | **IFSC-Codespace-ENG-ADS-JAVA-POO (66)** |
-| Latest push | **telecom-news-radar (today)** | Longest dormant | **TELE-RF-Arduino-nRF24L01 (2,057 d)** |
+| Latest push | **ai-news-radar (today)** | Longest dormant | **TELE-RF-Arduino-nRF24L01 (2,057 d)** |
 | First repository | **rmayormartins.github.io (2021-05-07)** | Newest repository | **ifsc-sat (2026-12-16)** |
 | Repos with open issues | **3 (IFSC-TCC-TYPST, REPL-PY-pygames-dragster, sat-commander)** | Followers | **56** |
 | Contributions (12 mo) | **638** | Commits (12 mo) | **571** |
@@ -108,12 +108,12 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 
 | | Live site | Source | Language | Last deploy |
 |:-:|:--|:--|:--|--:|
+| 📡 | [ai-news-radar](https://rmayormartins.github.io/ai-news-radar/) | [code](https://github.com/rmayormartins/ai-news-radar) | HTML | today |
 | 📡 | [telecom-news-radar](https://rmayormartins.github.io/telecom-news-radar/) | [code](https://github.com/rmayormartins/telecom-news-radar) | HTML | today |
 | 🛰️ | [starlink-commander](https://rmayormartins.github.io/starlink-commander/) | [code](https://github.com/rmayormartins/starlink-commander) | JavaScript | today |
 | 🎓 | [ifsc-sat](https://rmayormartins.github.io/ifsc-sat/) | [code](https://github.com/rmayormartins/ifsc-sat) | HTML | today |
 | 🌐 | [spacelab-dashboard](https://rmayormartins.github.io/spacelab-dashboard/) | [code](https://github.com/rmayormartins/spacelab-dashboard) | HTML | today |
 | 🎓 | [ifsc-riscosj](https://rmayormartins.github.io/ifsc-riscosj/) | [code](https://github.com/rmayormartins/ifsc-riscosj) | HTML | today |
-| 📡 | [ai-news-radar](https://rmayormartins.github.io/ai-news-radar/) | [code](https://github.com/rmayormartins/ai-news-radar) | HTML | today |
 | 📶 | [telecom-tools](https://rmayormartins.github.io/telecom-tools/) | [code](https://github.com/rmayormartins/telecom-tools) | HTML | today |
 | 🎓 | [ifsc-sdr](https://rmayormartins.github.io/ifsc-sdr/) | [code](https://github.com/rmayormartins/ifsc-sdr) | HTML | 1 d ago |
 | 🏠 | [rmayormartins.github.io](https://rmayormartins.github.io/) | [code](https://github.com/rmayormartins/rmayormartins.github.io) | HTML | 7 d ago |
@@ -141,7 +141,7 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 | 🎓 | [IFSC-pesquisa-ensino-2025](https://rmayormartins.github.io/IFSC-pesquisa-ensino-2025/) | [code](https://github.com/rmayormartins/IFSC-pesquisa-ensino-2025) | HTML | 10 mo ago |
 | 🌐 | [gym-tracker](https://rmayormartins.github.io/gym-tracker/) | [code](https://github.com/rmayormartins/gym-tracker) | HTML | 1.0 y ago |
 | 🌐 | [Kamtech-sisdev-barra-do-rio](https://rmayormartins.github.io/Kamtech-sisdev-barra-do-rio/) | [code](https://github.com/rmayormartins/Kamtech-sisdev-barra-do-rio) | HTML | 1.1 y ago |
-| 🌐 | [kamtech](https://rmayormartins.github.io/kamtech/) | [code](https://github.com/rmayormartins/kamtech) | HTML | 1.1 y ago |
+| 🌐 | [kamtech](https://rmayormartins.github.io/kamtech/) | [code](https://github.com/rmayormartins/kamtech) | HTML | 1.2 y ago |
 | 🌐 | [mapa-risco](https://rmayormartins.github.io/mapa-risco/) | [code](https://github.com/rmayormartins/mapa-risco) | HTML | 1.2 y ago |
 | 🌐 | [sigap-sc-portos](https://rmayormartins.github.io/sigap-sc-portos/) | [code](https://github.com/rmayormartins/sigap-sc-portos) | JavaScript | 1.2 y ago |
 | 🌐 | [mapa-alagamentos](https://rmayormartins.github.io/mapa-alagamentos/) | [code](https://github.com/rmayormartins/mapa-alagamentos) | HTML | 1.3 y ago |
@@ -153,14 +153,14 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 
 | Repository | Language | ⭐ | 🍴 | Created | Last push | Signal |
 |:--|:--|--:|--:|:--|--:|:-:|
+| [ai-news-radar](https://github.com/rmayormartins/ai-news-radar) [🌐](https://rmayormartins.github.io/ai-news-radar/) | HTML | 0 | 0 | Jun 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
+| [rmayormartins](https://github.com/rmayormartins/rmayormartins) | Python | 0 | 0 | May 2021 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
 | [telecom-news-radar](https://github.com/rmayormartins/telecom-news-radar) [🌐](https://rmayormartins.github.io/telecom-news-radar/) | HTML | 0 | 0 | Jun 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
 | [starlink-commander](https://github.com/rmayormartins/starlink-commander) [🌐](https://rmayormartins.github.io/starlink-commander/) | JavaScript | 0 | 0 | Aug 2025 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
 | [ifsc-sat](https://github.com/rmayormartins/ifsc-sat) [🌐](https://rmayormartins.github.io/ifsc-sat/) | HTML | 0 | 0 | Dec 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
 | [spacelab-dashboard](https://github.com/rmayormartins/spacelab-dashboard) [🌐](https://rmayormartins.github.io/spacelab-dashboard/) | HTML | 0 | 0 | Nov 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
 | [ifsc-riscosj](https://github.com/rmayormartins/ifsc-riscosj) [🌐](https://rmayormartins.github.io/ifsc-riscosj/) | HTML | 0 | 0 | Nov 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
-| [ai-news-radar](https://github.com/rmayormartins/ai-news-radar) [🌐](https://rmayormartins.github.io/ai-news-radar/) | HTML | 0 | 0 | Jun 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
 | [telecom-tools](https://github.com/rmayormartins/telecom-tools) [🌐](https://rmayormartins.github.io/telecom-tools/) | HTML | 0 | 0 | Apr 2026 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
-| [rmayormartins](https://github.com/rmayormartins/rmayormartins) | Python | 0 | 0 | May 2021 | today | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
 | [ifsc-sdr](https://github.com/rmayormartins/ifsc-sdr) [🌐](https://rmayormartins.github.io/ifsc-sdr/) | HTML | 0 | 0 | Dec 2026 | 1 d ago | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
 | [rmayormartins.github.io](https://github.com/rmayormartins/rmayormartins.github.io) [🌐](https://rmayormartins.github.io/) | HTML | 0 | 0 | May 2021 | 7 d ago | <img src="assets/signal-5.svg" height="14" alt="signal 5/5"> |
 | [math-cheatsheet](https://github.com/rmayormartins/math-cheatsheet) [🌐](https://rmayormartins.github.io/math-cheatsheet/) | HTML | 0 | 0 | Dec 2026 | 18 d ago | <img src="assets/signal-4.svg" height="14" alt="signal 4/5"> |
@@ -189,7 +189,7 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 | [IFSC-pesquisa-ensino-2025](https://github.com/rmayormartins/IFSC-pesquisa-ensino-2025) [🌐](https://rmayormartins.github.io/IFSC-pesquisa-ensino-2025/) | HTML | 0 | 0 | Feb 2026 | 10 mo ago | <img src="assets/signal-2.svg" height="14" alt="signal 2/5"> |
 | [gym-tracker](https://github.com/rmayormartins/gym-tracker) [🌐](https://rmayormartins.github.io/gym-tracker/) | HTML | 0 | 0 | Dec 2025 | 1.0 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
 | [Kamtech-sisdev-barra-do-rio](https://github.com/rmayormartins/Kamtech-sisdev-barra-do-rio) [🌐](https://rmayormartins.github.io/Kamtech-sisdev-barra-do-rio/) | HTML | 0 | 0 | Oct 2025 | 1.1 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
-| [kamtech](https://github.com/rmayormartins/kamtech) [🌐](https://rmayormartins.github.io/kamtech/) | HTML | 0 | 0 | Oct 2025 | 1.1 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
+| [kamtech](https://github.com/rmayormartins/kamtech) [🌐](https://rmayormartins.github.io/kamtech/) | HTML | 0 | 0 | Oct 2025 | 1.2 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
 | [mapa-risco](https://github.com/rmayormartins/mapa-risco) [🌐](https://rmayormartins.github.io/mapa-risco/) | HTML | 0 | 0 | Oct 2025 | 1.2 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
 | [sigap-sc-portos](https://github.com/rmayormartins/sigap-sc-portos) [🌐](https://rmayormartins.github.io/sigap-sc-portos/) | JavaScript | 0 | 0 | Oct 2025 | 1.2 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
 | [mapa-alagamentos](https://github.com/rmayormartins/mapa-alagamentos) [🌐](https://rmayormartins.github.io/mapa-alagamentos/) | HTML | 0 | 0 | Sep 2025 | 1.3 y ago | <img src="assets/signal-1.svg" height="14" alt="signal 1/5"> |
@@ -247,7 +247,7 @@ He is currently the Research and Innovation Coordinator at the IFSC São José C
 
 </details>
 
-<p align="right"><sub>🤖 Auto-updated daily by <a href="generate_stats.py">generate_stats.py</a> (GitHub Actions) · last sync 2026-12-26 12:05 UTC</sub></p>
+<p align="right"><sub>🤖 Auto-updated daily by <a href="generate_stats.py">generate_stats.py</a> (GitHub Actions) · last sync 2026-12-26 12:15 UTC</sub></p>
 <!--END_STATS-->
 
 #### <img src="assets/sec-stack.svg" width="100%" alt="Section 07: TECH STACK. languages, libraries and rigs.">
